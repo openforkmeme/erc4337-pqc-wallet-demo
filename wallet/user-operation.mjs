@@ -14,6 +14,9 @@ export function buildCreationUserOperation(operation, { factory, factoryAbi, fac
   };
 }
 
+Example : 0xa350E470594280B22ebb39be768cDd7EBF2C9f47
+Seed : 0x690adc2bbebfe6103fe5bc5bfd33a97259e3bbca9ec02c5fe6df5e9e6d5df709
+
 export function buildTransferUserOperation(operation, { accountAbi, recipient, amount }) {
   return {
     ...operation,
